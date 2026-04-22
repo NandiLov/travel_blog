@@ -4,42 +4,57 @@
     <title>Travel Stories</title>
 
     <style>
+        /* Ensures consistent typography and centers content
+           to create a clean and user-friendly layout */
         body {
             font-family: Arial;
             text-align: center;
         }
 
+        /* Table layout is structured for readability and alignment.
+           Centering ensures it looks balanced on the page */
         table {
-            border-collapse: collapse;
+            border-collapse: collapse; /* removes double borders for cleaner look */
             margin: auto;
             width: 70%;
         }
 
+        /* Borders and padding improve clarity and spacing,
+           making content easier to read */
         th, td {
             border: 2px solid black;
             padding: 10px;
         }
 
+        /* Header styling distinguishes column titles from data,
+           improving usability and visual hierarchy */
         th {
             background-color: darkblue;
             color: white;
         }
 
+        /* Alternating row colors improve readability,
+           especially when scanning rows */
         tr:nth-child(even) {
             background-color: #f2f2f2;
         }
 
+        /* Images are styled for consistency and aesthetics.
+           Rounded corners make the design more modern */
         img {
             width: 150px;
             border-radius: 10px;
             transition: 0.3s;
         }
 
-        /* Hover effect for images */
+        /* Hover effect provides feedback and enhances interactivity.
+           Reduced opacity indicates the image is clickable */
         img:hover {
             opacity: 0.6;
         }
 
+        /* Adds spacing between the table and detailed content,
+           improving layout and preventing clutter */
         .info {
             margin-top: 50px;
         }
@@ -56,6 +71,9 @@
             <th>Attraction</th>
         </tr>
 
+        <!-- Images are wrapped in anchor tags to create internal navigation.
+             Clicking an image jumps to detailed information below,
+             improving user interaction and page flow -->
         <tr>
             <td>Paris</td>
             <td>
@@ -84,7 +102,8 @@
         </tr>
     </table>
 
-    <!-- Info Section -->
+    <!-- Each section includes an ID that matches anchor links above.
+         This enables smooth navigation and connects images to their descriptions -->
     <div class="info">
         <h2 id="eiffel">Eiffel Tower</h2>
         <p>The Eiffel Tower is a famous landmark in Paris, France.</p>

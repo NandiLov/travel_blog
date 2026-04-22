@@ -4,50 +4,63 @@
     <title>Travel Blog - Home</title>
 
     <style>
-        /* General page styling */
+        /* Applies a clean, readable font and centers content.
+           This improves overall user experience and keeps the layout simple and balanced */
         body {
             font-family: Arial;
             text-align: center;
         }
 
-        /* Number blocks */
+        /* Creates circular interactive navigation blocks.
+           Flexbox is used to perfectly center numbers inside the circles,
+           improving visual alignment and modern UI design */
         .block {
-            display: inline-block;
+            display: inline-flex;
+            justify-content: center; /* centers content horizontally */
+            align-items: center; /* centers content vertically */
             width: 80px;
             height: 80px;
-            line-height: 80px;
             margin: 10px;
             font-size: 24px;
             color: white;
-            border-radius: 50%;
-            cursor: pointer;
+            border-radius: 50%; /* ensures shape is a perfect circle */
+            cursor: pointer; /* signals that element is clickable */
         }
 
-        /* Different colors */
+        /* Each class gives a unique color to distinguish sections visually.
+           This helps users quickly identify and navigate between continents */
         .one { background-color: red; }
         .two { background-color: blue; }
         .three { background-color: green; }
         .four { background-color: purple; }
 
-        /* Hover effect */
+        /* Hover effect provides feedback when users interact with elements.
+           Scaling adds emphasis, improving interactivity and engagement */
         .block:hover {
             opacity: 0.7;
             transform: scale(1.1);
         }
 
-        /* List styling */
+        /* Headings use distinct colors to create a clear visual hierarchy,
+           helping users differentiate major sections (continents) */
         h2 {
             color: darkblue;
         }
 
+        /* Secondary heading styling (not heavily used here but included
+           for consistency and future scalability of the design) */
         h3 {
             color: darkred;
         }
 
+        /* Square bullets visually separate city lists from numbered country lists,
+           improving readability and structure */
         ul {
             list-style-type: square;
         }
 
+        /* Keeps ordered lists centered while aligning text left,
+           ensuring content remains readable and well-organized */
         ol {
             text-align: left;
             display: inline-block;
@@ -59,7 +72,8 @@
 
     <h1>🌍 Travel Blog</h1>
 
-    <!-- Number Blocks -->
+    <!-- Navigation blocks use anchor links to jump to sections.
+         This avoids page reloads and improves user navigation efficiency -->
     <a href="#europe"><div class="block one">1</div></a>
     <a href="#asia"><div class="block two">2</div></a>
     <a href="#america"><div class="block three">3</div></a>
@@ -67,9 +81,14 @@
 
     <hr>
 
-    <!-- Europe -->
+    <!-- Each section has an ID to enable internal navigation.
+         This structure supports usability and logical content organization -->
+
     <h2 id="europe">Destination 1. Europe</h2>
     <ol>
+        <!-- Ordered lists represent countries (main categories),
+             while nested unordered lists represent cities (subcategories).
+             This hierarchy improves clarity and follows semantic HTML practices -->
         <li>France
             <ul>
                 <li>Paris</li>
@@ -93,7 +112,6 @@
         </li>
     </ol>
 
-    <!-- Asia -->
     <h2 id="asia">Destination 2. Asia</h2>
     <ol>
         <li>Japan
@@ -119,7 +137,6 @@
         </li>
     </ol>
 
-    <!-- America -->
     <h2 id="america">Destination 3. America</h2>
     <ol>
         <li>USA
@@ -145,7 +162,6 @@
         </li>
     </ol>
 
-    <!-- Africa -->
     <h2 id="africa">Destination 4. Africa</h2>
     <ol>
         <li>South Africa

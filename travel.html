@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Stories</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin: auto;
+            width: 70%;
+        }
+
+        th, td {
+            border: 2px solid black;
+            padding: 10px;
+        }
+
+        th {
+            background-color: darkblue;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        img {
+            width: 150px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        /* Hover effect for images */
+        img:hover {
+            opacity: 0.6;
+        }
+
+        .info {
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>✈ Travel Destinations</h1>
+
+    <table>
+        <tr>
+            <th>Destination</th>
+            <th>Attraction</th>
+        </tr>
+
+        <tr>
+            <td>Paris</td>
+            <td>
+                <a href="#eiffel">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg">
+                </a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Rome</td>
+            <td>
+                <a href="#colosseum">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Colosseo_2020.jpg">
+                </a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>New York</td>
+            <td>
+                <a href="#statue">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Statue_of_Liberty_7.jpg">
+                </a>
+            </td>
+        </tr>
+    </table>
+
+    <!-- Info Section -->
+    <div class="info">
+        <h2 id="eiffel">Eiffel Tower</h2>
+        <p>The Eiffel Tower is a famous landmark in Paris, France.</p>
+
+        <h2 id="colosseum">Colosseum</h2>
+        <p>The Colosseum is an ancient amphitheater in Rome, Italy.</p>
+
+        <h2 id="statue">Statue of Liberty</h2>
+        <p>The Statue of Liberty is a symbol of freedom in New York, USA.</p>
+    </div>
+
+</body>
+</html>
